@@ -1,0 +1,25 @@
+# Data Analysis
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Explainable AI
+shap
+lime
+
+# Application
+streamlit
+
+# Notebook Environment
+jupyter
+ipykernel
+
+
+pip install -r requirements.txt
