@@ -6,11 +6,12 @@ The **F1 Intelligence Project** focuses on analyzing historical Formula 1 race d
 
 The project follows a complete data science workflow, starting with problem definition and data understanding, followed by data cleaning, exploratory data analysis, preprocessing, feature engineering, model development, evaluation, explainable AI, and application development.
 
-The final prediction objective and target variable will be determined after inspecting the available datasets and understanding their structure.
+The project currently defines two supervised prediction tasks based on the main `race_results` tables: (1) classification of a driver's result as `Classified` or `Not Classified`, using `classificationTarget`; and (2) regression to predict `positionNumber` for records with a valid finishing position. Input features must be available before the race starts to avoid data leakage.
 
 ## 2. Project Objectives
 
 - Understand the structure and quality of historical Formula 1 data.
+- Predict driver classification status (`Classified` / `Not Classified`) and finishing position using pre-race information.
 - Identify patterns and relationships related to race performance.
 - Prepare reliable datasets for machine learning.
 - Develop and compare suitable machine learning models.
@@ -71,7 +72,7 @@ Responsibilities:
 
 Expected files:
 - `02_Data_Cleaning.ipynb`
-- Cleaned datasets saved in the appropriate processed-data location when required.
+- Cleaned datasets exported to `data/processed/` as `train_clean.csv`, `validation_clean.csv`, and `test_clean.csv`.
 
 **Handoff to Member 2:**
 
@@ -365,4 +366,4 @@ The final repository should contain:
 - Functional Streamlit application.
 - Instructions for reproducing and running the project.
 
-The final prediction target, selected features, and model type will be confirmed after completing problem definition and data understanding.
+The two prediction targets are defined in Task 1: `classificationTarget` for classification and `positionNumber` for regression. The modeling team must finalize the usable pre-race feature set and ensure that no post-race information or target leakage is introduced.
