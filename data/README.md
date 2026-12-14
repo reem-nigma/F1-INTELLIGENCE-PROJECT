@@ -45,9 +45,15 @@ The original dataset currently remains on Google Drive.
 
 ### processed/
 
-Reserved for cleaned and transformed datasets generated during the project workflow.
+Contains the cleaned main race-results datasets produced by Task 2. The current files are:
 
-Processed files should be saved here only when they are needed for subsequent tasks or reproducibility.
+| File | Dataset | Rows | Columns |
+|---|---|---:|---:|
+| `train_clean.csv` | Training (2010–2022) | 5,517 | 35 |
+| `validation_clean.csv` | Validation (2023–2024) | 919 | 35 |
+| `test_clean.csv` | Testing (2025) | 480 | 35 |
+
+These files are the handoff from Task 2 to the subsequent EDA and preprocessing tasks.
 
 ## 4. Loading the Dataset
 
@@ -75,9 +81,9 @@ After running the shared loading notebook, the following variables will be avail
 | Variable | Contents |
 |---|---|
 | `data` | All loaded tables organized by dataset group |
-| `train_raw` | Training dataset tables |
-| `val_raw` | Validation dataset tables |
-| `test_raw` | Testing dataset tables |
+| `train_raw` | Main training `race_results` DataFrame |
+| `val_raw` | Main validation `race_results` DataFrame |
+| `test_raw` | Main testing `race_results` DataFrame |
 | `shared_tables` | Shared supporting tables |
 | `additional_tables` | Additional supporting tables |
 
@@ -96,17 +102,15 @@ These variables provide the starting point for the assigned project tasks.
 
 ## 7. Processed Data Naming
 
-Use descriptive filenames that identify the dataset and processing stage.
-
-Examples:
+Use descriptive filenames that identify the dataset and processing stage. Task 2 currently exports:
 
 ```text
-race_results_cleaned.csv
-race_results_preprocessed.csv
-modeling_dataset.csv
+train_clean.csv
+validation_clean.csv
+test_clean.csv
 ```
 
-These are naming examples only. The final files and formats will depend on the actual cleaning and preprocessing decisions.
+Later preprocessing tasks should use separate filenames so the cleaned handoff files remain unchanged.
 
 ## 8. Reproducibility
 
